@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    int age = 25; //declaring an integer variable age
+    int age = 30; //declaring an integer variable age
     float height = 5.8; //declaring and initializing a float variable height
     char first_letter = 'A'; //declaring and initializing a char variable first_letter
 
