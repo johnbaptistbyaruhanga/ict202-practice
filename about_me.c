@@ -3,7 +3,7 @@
 
 int main()
 {
-    int age = 21; // declaring an integer variable age
+    int age = 30; // declaring an integer variable age
 
     float height; // declaring a float variable height
     height = 5.8; // initializing the variable height
