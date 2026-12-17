@@ -1,21 +1,19 @@
+
 #include <stdio.h>
-#define PRICE 4500
 
 int main()
 {
-    int kilograms, cash, cost, change;
+    int age = 21; // declaring an integer variable age
 
-    printf("Enter the number of kilograms: ");
-    scanf("%d", &kilograms);
+    float height; // declaring a float variable height
+    height = 5.8; // initializing the variable height
 
-    printf("Enter the cash paid: ");
-    scanf("%d", &cash);
+    char first_letter;
+    first_letter = 'A'; // initializing the variable first_letter
 
-    cost = kilograms * PRICE;
-    change = cash - cost;
-
-    printf("COST: %d", cost);
-    printf("CHANGE: %d", change);
+    printf("MY AGE IS 21\n");
+    printf("MY HEIGHT IS: %.1f\n", height);
+    printf("First letter: %c\n", first_letter);
 
     return 0;
 }
