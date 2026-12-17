@@ -1,5 +1,5 @@
 #include <stdio.h>
-#define PRICE 4500
+#define PRICE 6000
 
 int main()
 {
