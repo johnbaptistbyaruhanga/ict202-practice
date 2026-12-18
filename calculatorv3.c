@@ -24,15 +24,15 @@ int main(void)
     case 1:
         result = num1 + num2;
         printf("Result: %.1f\n", result);
-        break;
+      
     case 2:
         result = num1 - num2;
         printf("Result: %.1f\n", result);
-        break;
+      
     case 3:
         result = num1 * num2;
         printf("Result: %.1f\n", result);
-        break;
+     
     case 4:
         if (num2 == 0)
         {
@@ -41,7 +41,7 @@ int main(void)
         }
         result = num1 / num2;
         printf("Result: %.1f\n", result);
-        break;
+      
     
     default:
         printf("Invalid option.\n");
