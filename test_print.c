@@ -9,7 +9,8 @@ int main(void)
 
     if (marks >= 80 && marks <= 100)
     {
-        printf("GREAT: A.\n");
+        printf("PASSED \n");
+        printf("Congratulations! You have passed with flying colors!\n");
 
     }
     else if (marks >= 0 && marks < 50)
