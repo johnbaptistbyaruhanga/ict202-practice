@@ -16,7 +16,7 @@ int main(void)
     printf("2. Subtract\n");
     printf("3. Multiply\n");
     printf("4. Divide\n");
-    printf("Choose an option: ");
+    printf("ENTER OPTION HERE: ");
     scanf("%d", &option);
 
     if (option == 1)
