@@ -4,13 +4,13 @@ int main(void)
 {
     int marks;
 
-    printf("Enter your marks: ");
+    printf("Enter student marks: ");
     scanf("%d", &marks);
 
-    if (marks >= 50 && marks <= 100)
+    if (marks >= 80 && marks <= 100)
     {
-        printf("You have passed.\n");
-        printf("Congratulations!\n");
+        printf("GREAT: A.\n");
+
     }
     else if (marks >= 0 && marks < 50)
     {
